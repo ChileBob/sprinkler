@@ -1,0 +1,3 @@
+# ESP32 Sprinkler Controller
+
+Its a work in progress....
